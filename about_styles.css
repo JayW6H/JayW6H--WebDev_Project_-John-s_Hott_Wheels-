@@ -1,16 +1,45 @@
 /* J.Hulin*/
 
 /* .red{display:inline}*/
-.sticky 
-    {
-      position: sticky; /* Acts like relative until scrolling past its top value, then it sticks */
-      top: 0; /* Become§lled to the top of the viewport */
-      background-color: rgb(147, 104, 40);
-      padding: 1px;
-    }
+.sticky {
+    position: sticky; /* Acts like relative until scrolling past its top value, then it sticks */
+    top: 0; /* Becomes fixed to the top of the viewport */
+    background-color: rgb(147, 104, 40);
+    padding: 1px;
+}
 
-body
-    {background-color: #972929;}
+body{
+    background-color: blue;
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+  body{
+    background-color: green;
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+  body{
+    background-color: yellow;
+  }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+  body{
+    background-color: pink;
+  }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  body{
+    background-color: red;
+  }
+}
+
 p
     {   
         width: 400px;
@@ -57,14 +86,12 @@ a:hover
     {
         color: rgb(70, 5, 0);
     }
-h1
-    {
-    
-        font-family: 'Futura Std', sans-serif;
-        text-align: center ;
-        background-color: rgb(227, 106, 106) width 200 px;
-
-    }
+h1 {
+    font-family: 'Futura Std', sans-serif;
+    text-align: center;
+    background-color: rgb(227, 106, 106);
+    width: 200px;
+}
 h2
     {
         font-family: "Silkscreen", sans-serif;
