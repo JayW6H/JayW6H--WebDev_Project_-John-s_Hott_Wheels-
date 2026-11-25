@@ -9,6 +9,51 @@
   
 }
 
+/* Base styles (applies to everything unless overridden) */
+body {
+  font-size: 16px;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+/* 1. Mobile devices (width < 600px) */
+@media screen and (max-width: 599px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .container {
+    flex-direction: column; /* Stack items vertically on small screens */
+  }
+}
+
+/* 2. Tablets (width between 600px and 1024px) */
+@media screen and (min-width: 600px) and (max-width: 1024px) {
+  body {
+    font-size: 15px;
+    padding: 15px;
+  }
+
+  .container {
+    flex-wrap: wrap; /* Allow items to wrap into 2 columns */
+  }
+}
+
+/* 3. Desktop screens (width > 1024px) */
+@media screen and (min-width: 1025px) {
+  .container {
+    max-width: 1200px;
+    margin: 0 auto; /* Center content on large screens */
+  }
+}
+
+
  summary  {
   background-color: rgb(255, 255, 255);
   width: 820px;
@@ -37,37 +82,7 @@ nav:hover
 .container h2 {
   flex-basis: 100%;
 }
-body{
-    background-color: blue;
-}
 
-/* Small devices (portrait tablets and large phones, 600px and up) */
-@media only screen and (min-width: 600px) {
-  body{
-    background-color: green;
-  }
-}
-
-/* Medium devices (landscape tablets, 768px and up) */
-@media only screen and (min-width: 768px) {
-  body{
-    background-color: yellow;
-  }
-}
-
-/* Large devices (laptops/desktops, 992px and up) */
-@media only screen and (min-width: 992px) {
-  body{
-    background-color: pink;
-  }
-}
-
-/* Extra large devices (large laptops and desktops, 1200px and up) */
-@media only screen and (min-width: 1200px) {
-  body{
-    background-color: red;
-  }
-}
 
 .container img {
   box-sizing: border-box;
