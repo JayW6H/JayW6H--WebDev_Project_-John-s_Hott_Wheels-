@@ -63,7 +63,7 @@ body {
 nav {
   text-align: right;
   color: rgb(148, 105, 105);
-  width : 140px ;
+  width : 170px ;
   transition: width 8s ease 1s;
 }
 

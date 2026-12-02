@@ -1,0 +1,11 @@
+nav {
+  text-align: right;
+  color: rgb(148, 105, 105);
+  width : 180px ;
+  transition: width 8s ease 1s;
+}
+
+nav:hover 
+{
+  	width: 850px;
+}
